@@ -1,5 +1,9 @@
 var postsArr = [];
 
+function renderPosts(img,name,at,){
+
+}
+
 async function getPosts() {
   const posts = "https// ";
 

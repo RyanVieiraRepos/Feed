@@ -17,3 +17,144 @@ body {
     -moz-osx-font-smoothing: grayscale;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
+
+.main {
+
+    display: flex;
+    justify-content: center;
+
+    width: 100%;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+
+
+
+
+
+    background-color: white;
+    box-shadow: 0.02px 0.02px 10px 1px rgb(71, 71, 71);
+
+    border-radius: 7px;
+    margin: 20px;
+    padding: 20px;
+    width: 300px;
+    height: 500px;
+
+
+}
+
+.headerLogoStrong {
+
+
+    padding: 20px;
+    font-size: 1.7rem;
+    cursor: pointer;
+
+
+
+}
+
+.headerMenuContainer {
+    display: flex;
+
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.headerMenuContainer strong {
+    padding-left: 20px;
+    padding-bottom: 10px;
+    font-size: 1.6rem;
+    cursor: pointer;
+
+}
+
+
+.body {
+    display: flex;
+    flex-direction: column;
+
+
+    align-items: center;
+
+
+    background-color: white;
+    box-shadow: 0.02px 0.02px 10px 1px rgb(71, 71, 71);
+
+    border-radius: 7px;
+    margin: 20px;
+    padding: 20px;
+    width: 700px;
+    height: 100%;
+}
+
+.body strong {
+
+    padding: 3px;
+    padding-bottom: 20px;
+    font-size: 1.3rem;
+    color: rgb(54, 42, 27);
+    border-bottom: 3px solid black;
+    cursor: pointer;
+    transition: 0.4s;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+
+}
+
+
+.postsContainer {
+    display: flex;
+    flex: column;
+
+
+    border-top: 1px solid black;
+    width: 100%;
+    height: 100vw;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.loadingPosts {
+    width: 200px;
+    margin-top: 30px;
+    align-self: center;
+}
+
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    flex: ;
+
+    align-items: center;
+
+
+    background-color: white;
+    box-shadow: 0.02px 0.02px 10px 1px rgb(71, 71, 71);
+
+    border-radius: 7px;
+    margin: 20px;
+    padding: 10px;
+    width: 400px;
+    height: 500px;
+}
+
+.menu input {
+    width: 90%;
+
+
+    height: 20px;
+    border: none;
+    border-bottom: 1px solid black;
+    padding: 10px;
+    padding-left: 12px;
+    font-size: 1.05rem;
+    margin-top: 10px;
+
+}
